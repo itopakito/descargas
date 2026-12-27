@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /tester-hub.html
+Disallow: /tester-hub-login.html
+Disallow: /fincagest.html
+
+Sitemap: https://aparcaqui.es/sitemap.xml
