@@ -1,64 +1,235 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aparca Aquí — Plazas de garaje de particulares por horas, días y meses</title>
-<meta name="description" content="Aparca Aquí: alquila tu plaza de garaje o encuentra dónde aparcar. Por horas, días, semanas y meses, en España y fuera. Empresa dada de alta, con factura.">
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aparca Aquí — Alquila plazas de garaje de particulares</title>
+<meta name="description" content="Aparca Aquí conecta propietarios de plazas de garaje con conductores. Alquiler por horas, días, semanas y meses en España y fuera. Empresa dada de alta, con factura de la comisión.">
+<meta name="theme-color" content="#0b3d2e">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#14231d;background:#f4f8f7;line-height:1.55}
-.hero{background:linear-gradient(160deg,#0b6e4f,#123c2e);color:#fff;text-align:center;padding:3rem 1rem 2.4rem}
-.logo{font-size:4rem;line-height:1}.hero h1{font-size:2.6rem;margin:.4rem 0}.hero p{font-size:1.2rem;max-width:560px;margin:.5rem auto}
-.badge{display:inline-block;background:#ffd23f;color:#14231d;font-weight:800;border-radius:999px;padding:.35rem 1rem;margin-top:.8rem}
-main{max-width:760px;margin:0 auto;padding:1rem}
-.btn{display:block;margin:1rem 0;padding:1.15rem;border-radius:16px;background:#1b7a43;color:#fff;font-size:1.25rem;font-weight:800;text-decoration:none;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.15)}
-.btn2{background:#2456c8}.small{color:#555;text-align:center}
-.card{background:#fff;border-radius:18px;padding:1.1rem 1.3rem;margin:1rem 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.card h2{margin:.2rem 0 .6rem;font-size:1.35rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.hero h1{font-size:2.1rem}}
-.big{font-size:2rem}footer{max-width:760px;margin:2rem auto;padding:1rem;color:#555;font-size:.92rem}
-footer a{color:#0b6e4f}details{background:#fff;border-radius:14px;padding:1rem 1.2rem;margin:.7rem 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-summary{font-weight:800;font-size:1.1rem;cursor:pointer}
+:root{--green:#0b6e4f;--dark:#0b3d2e;--ink:#14231d;--muted:#5b6b64;--line:#dfe8e3;--soft:#f3f7f5;--yellow:#ffd23f;--blue:#2456c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:900;font-size:1.25rem;letter-spacing:-.02em}
+.mark{width:42px;height:42px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:1.45rem;font-weight:900;box-shadow:0 6px 18px rgba(11,110,79,.25)}
+.links{display:flex;gap:24px;align-items:center;font-weight:650;color:#33463d}.links a{text-decoration:none}.links a:hover{color:var(--green)}
+.navcta{background:var(--dark);color:#fff!important;padding:10px 17px;border-radius:999px}
+.hero{background:radial-gradient(circle at 85% 15%,rgba(255,210,63,.28),transparent 28%),linear-gradient(145deg,#082f24,#0b6e4f 62%,#12805d);color:#fff;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center;padding:72px 0 78px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 13px;font-weight:750;font-size:.92rem}
+h1{font-size:clamp(2.55rem,6vw,4.7rem);line-height:1.03;letter-spacing:-.045em;margin:22px 0 18px}
+.lead{font-size:clamp(1.08rem,2vw,1.32rem);color:#e8f5ef;max-width:650px;margin:0 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:13px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border-radius:14px;padding:15px 22px;font-weight:850;text-decoration:none;transition:.18s}
+.btn:hover{transform:translateY(-2px)}.primary{background:var(--yellow);color:#17231d;box-shadow:0 12px 28px rgba(0,0,0,.2)}.ghost{border:1px solid rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.08)}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:#e8f5ef;font-weight:650;font-size:.96rem}
+.phone{justify-self:center;width:min(330px,88vw);background:#101b17;border-radius:42px;padding:13px;box-shadow:0 35px 80px rgba(0,0,0,.35);transform:rotate(2deg)}
+.screen{background:#f7faf8;border-radius:32px;overflow:hidden;min-height:590px;color:var(--ink)}
+.apphead{background:var(--dark);color:#fff;padding:24px 21px 20px}.apphead small{opacity:.78}.apphead strong{display:block;font-size:1.55rem;line-height:1.15;margin-top:3px}
+.search{margin:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;color:var(--muted);box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.spot{margin:0 18px 14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 7px 20px rgba(20,35,29,.06)}
+.spot-top{display:flex;justify-content:space-between;gap:12px}.spot b{font-size:1.02rem}.price{color:var(--green);font-weight:900;white-space:nowrap}
+.meta{color:var(--muted);font-size:.9rem;margin-top:4px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.tag{background:#e7f3ed;color:#07583f;border-radius:999px;padding:4px 9px;font-size:.78rem;font-weight:750}
+.reserve{margin:4px 18px 20px;background:var(--green);color:#fff;text-align:center;font-weight:850;border-radius:14px;padding:14px}
+section{padding:76px 0}.soft{background:var(--soft)}.section-head{max-width:760px;margin-bottom:34px}.kicker{color:var(--green);font-weight:900;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.035em;margin:9px 0 13px}.section-head p{color:var(--muted);font-size:1.08rem;margin:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 10px 30px rgba(20,35,29,.05)}
+.icon{width:52px;height:52px;border-radius:16px;background:#e7f3ed;display:grid;place-items:center;font-size:1.55rem;margin-bottom:17px}
+.card h3{font-size:1.28rem;margin:0 0 9px}.card p{color:var(--muted);margin:0}.card ul{padding-left:20px;color:#3d5047}.card li{margin:7px 0}
+.number{font-size:2.2rem;font-weight:950;color:var(--green);line-height:1;margin-bottom:16px}
+.band{background:var(--dark);color:#fff;border-radius:28px;padding:42px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.band p{color:#dcefe6}.checklist{list-style:none;padding:0;margin:0}.checklist li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16)}.checklist li:before{content:"✓";color:var(--yellow);font-weight:950;margin-right:11px}
+.example{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:stretch}.amount{font-size:2.5rem;font-weight:950;letter-spacing:-.04em}.arrow{display:grid;place-items:center;font-size:2rem;color:var(--green)}
+.download{background:linear-gradient(145deg,#fff8d6,#fff);border:1px solid #f0df9a;border-radius:28px;padding:42px;text-align:center}
+.download p{color:var(--muted);max-width:680px;margin:0 auto 25px}.download .actions{justify-content:center}.darkbtn{background:var(--dark);color:#fff}.bluebtn{background:var(--blue);color:#fff}
+.faq details,.legal details{background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px 22px;margin:12px 0}
+summary{font-weight:850;cursor:pointer;font-size:1.05rem}details p{color:var(--muted)}
+footer{background:#071f18;color:#cfe2da;padding:48px 0 100px}.footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:34px}footer a{color:#fff;text-decoration:none}footer p{color:#a9c4b9}
+.sticky{display:none;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;background:var(--dark);color:#fff;text-align:center;text-decoration:none;font-weight:900;border-radius:16px;padding:16px;box-shadow:0 14px 35px rgba(0,0,0,.28)}
+
+.publish{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}.formcard{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 14px 38px rgba(20,35,29,.07)}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-weight:750;font-size:.92rem}
+input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;padding:12px 13px;font:inherit;background:#fff}input:focus,select:focus,textarea:focus{outline:3px solid #bfe3d3;border-color:var(--green)}
+.formbtn{border:0;cursor:pointer;width:100%;margin-top:16px;background:var(--green);color:#fff}.formbtn:disabled{opacity:.55;cursor:wait}.status{margin-top:14px;padding:13px 15px;border-radius:13px;background:var(--soft);color:#33463d}.status.ok{background:#e7f6ee;color:#07583f}.status.err{background:#fff0f0;color:#8a1f1f}
+.sync{display:flex;gap:14px;align-items:flex-start;background:#eef7f2;border:1px solid #cfe7da;border-radius:18px;padding:18px;margin-top:18px}.sync strong{display:block}
+.spots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.spotcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(20,35,29,.05)}.spotcard h3{margin:0 0 6px}.spotprice{color:var(--green);font-weight:950;font-size:1.25rem}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px;background:#fff;border:1px dashed #cbd9d1;border-radius:20px}
+@media(max-width:850px){.publish,.spots{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}}
+@media(max-width:850px){.links a:not(.navcta){display:none}.hero-grid{grid-template-columns:1fr;padding:52px 0 60px}.phone{transform:none}.grid2,.grid3,.grid4,.band,.footer-grid{grid-template-columns:1fr}.example{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}section{padding:56px 0}.band,.download{padding:30px 22px}.sticky{display:block}}
 </style></head><body>
-<header class="hero"><div class="logo">🅿️</div><h1>Aparca Aquí</h1>
-<p>Tu plaza de garaje te da dinero.<br>¿Buscas dónde aparcar? Plazas de particulares cerca de ti.</p>
-<p><strong>Por horas, días, semanas y meses · España y fuera</strong></p>
-<span class="badge">✅ Empresa dada de alta · Con factura</span></header>
-<main>
-<p class="small"><strong>Descarga la app en 2 pasos</strong> (usa el mismo correo de Google en los dos):</p>
-<a class="btn" href="https://groups.google.com/g/testerspremium">1. Únete al grupo</a>
-<a class="btn btn2" href="https://play.google.com/store/apps/details?id=es.aparcaaqui.app">2. 📱 Descarga Aparca Aquí en Google Play</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">P</span> Aparca Aquí</a>
+<nav class="links"><a href="#como-funciona">Cómo funciona</a><a href="#publicar">Publicar plaza</a><a href="#plazas">Plazas</a><a href="#seguridad">Seguridad</a><a href="#preguntas">Preguntas</a><a class="navcta" href="#descargar">Descargar app</a></nav>
+</div></header>
 
-<div class="grid">
-<div class="card"><div class="big">🚗</div><h2>¿Tienes una plaza libre?</h2><p>Publícala <strong>gratis</strong>, al precio y en la moneda que tú pongas. Cobras el <strong>85&nbsp;%</strong> de cada reserva.</p></div>
-<div class="card"><div class="big">🔍</div><h2>¿Buscas dónde aparcar?</h2><p>Mira plazas cerca de ti <strong>sin registrarte</strong>. Reserva a precio cerrado, sin cargos ocultos.</p></div>
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">● Empresa dada de alta · Con factura</span>
+<h1>Tu plaza de garaje puede darte dinero.</h1>
+<p class="lead">Alquila plazas de particulares por horas, días, semanas o meses. Publica la tuya gratis o encuentra dónde aparcar cerca de ti, en España y fuera.</p>
+<div class="actions"><a class="btn primary" href="#descargar">📱 Descargar Aparca Aquí</a><a class="btn ghost" href="#como-funciona">Ver cómo funciona</a></div>
+<div class="trust"><span>✓ Publicar es gratis</span><span>✓ Precio cerrado</span><span>✓ Teléfonos ocultos</span><span>✓ Factura de la comisión</span></div>
 </div>
+<div class="phone" aria-label="Vista de ejemplo de la aplicación Aparca Aquí"><div class="screen">
+<div class="apphead"><small>🅿️ Aparca Aquí</small><strong>¿Dónde quieres aparcar?</strong></div>
+<div class="search">🔍 Busca una zona o dirección</div>
+<div class="spot"><div class="spot-top"><b>Plaza amplia en garaje</b><span class="price">3 €/hora</span></div><div class="meta">Acceso con mando · Coche grande</div><div class="tags"><span class="tag">Por horas</span><span class="tag">Por días</span><span class="tag">Precio cerrado</span></div></div>
+<div class="spot"><div class="spot-top"><b>Plaza cerca del centro</b><span class="price">12 €/día</span></div><div class="meta">Entrada independiente · Vigilancia</div><div class="tags"><span class="tag">Por días</span><span class="tag">Por meses</span></div></div>
+<div class="reserve">Reservar plaza</div>
+</div></div>
+</div></div>
 
-<div class="card"><h2>Cómo funciona</h2><ol>
-<li>Elige plaza y tiempo: horas, días, semanas o meses.</li>
-<li>Reserva y paga en la app. El dinero queda <strong>retenido y protegido</strong> hasta que todo termina bien.</li>
-<li>Código de llegada y contrato aceptado por los dos en la app, sin papel.</li>
-<li>Si la plaza no está libre, <strong>te devolvemos todo</strong>.</li>
-<li>Al salir, se libera el pago: 85&nbsp;% al propietario y 15&nbsp;% a Aparca Aquí.</li></ol></div>
+<main>
+<section><div class="wrap">
+<div class="section-head"><div class="kicker">Dos formas de usarla</div><h2>Para propietarios y conductores</h2><p>Una plaza vacía deja de estar parada. Y quien necesita aparcar sabe el precio antes de reservar, sin cargos ocultos.</p></div>
+<div class="grid2">
+<article class="card" id="propietarios"><div class="icon">🚗</div><h3>¿Tienes una plaza libre?</h3><p>Publícala gratis y decide cuándo está disponible, cuánto cuesta y en qué moneda.</p><ul><li>Recibes el <strong>85 %</strong> de cada reserva.</li><li>Por horas, días, semanas o meses.</li><li>Confirmas que la plaza está libre antes de la llegada.</li><li>Tu teléfono permanece oculto.</li></ul></article>
+<article class="card"><div class="icon">🔍</div><h3>¿Buscas dónde aparcar?</h3><p>Mira plazas cerca de ti sin registrarte y reserva solo cuando encuentres la que te conviene.</p><ul><li>Precio final visible antes de confirmar.</li><li>Código de llegada y contrato dentro de la app.</li><li>Chat privado con el propietario.</li><li>Devolución completa si la plaza no está libre.</li></ul></article>
+</div></div></section>
 
-<div class="card"><h2>🧾 Legal y con factura</h2>
-<p>Aparca Aquí es una actividad <strong>dada de alta en Hacienda</strong> (epígrafe 845, desde el 27/12/2026).
-Si la necesitas, te entregamos <strong>factura de nuestra comisión</strong> con IVA.
-Pago protegido con Stripe, teléfonos ocultos y chat dentro de la app.</p></div>
+<section class="soft" id="como-funciona"><div class="wrap">
+<div class="section-head"><div class="kicker">Proceso claro</div><h2>Cómo funciona</h2><p>Todo queda registrado en la aplicación: reserva, contrato, llegada y salida.</p></div>
+<div class="grid4">
+<article class="card"><div class="number">1</div><h3>Elige plaza</h3><p>Busca por zona y selecciona horas, días, semanas o meses.</p></article>
+<article class="card"><div class="number">2</div><h3>Reserva</h3><p>Comprueba el precio final y acepta el contrato dentro de la app.</p></article>
+<article class="card"><div class="number">3</div><h3>Llega y aparca</h3><p>Usa tu código de llegada. El propietario confirma que la plaza está libre.</p></article>
+<article class="card"><div class="number">4</div><h3>Termina tranquilo</h3><p>Al finalizar, se libera el pago: 85 % para el propietario y 15 % para Aparca Aquí.</p></article>
+</div></div></section>
 
-<details id="privacidad"><summary>🔒 Privacidad</summary>
-<p>Responsable: Francisco Javier Montilla Jiménez (Aparca Aquí), NIF 75752320A, epígrafe 845 (alta en Hacienda el 27/12/2026), C. Virgen del Valle 2, 03006 Alicante (España). Correo: <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a>.</p>
-<p>Tratamos los datos de tu cuenta, tu plaza y tus reservas solo para prestar el servicio. Los datos de tarjeta los trata Stripe; no guardamos números de tarjeta. No vendemos tus datos ni los usamos para publicidad de terceros. Los teléfonos permanecen ocultos entre propietario y cliente.</p>
-<p>Puedes pedir acceso, rectificación o borrado de tus datos escribiendo a hola@aparcaqui.es, y reclamar ante la Agencia Española de Protección de Datos.</p></details>
+<section id="seguridad"><div class="wrap"><div class="band">
+<div><div class="kicker" style="color:var(--yellow)">Confianza y respaldo</div><h2>Una empresa seria, no un anuncio suelto.</h2><p>Aparca Aquí es una actividad dada de alta en Hacienda desde el 27/12/2026, epígrafe 845. Si la necesitas, entregamos factura de nuestra comisión con IVA.</p></div>
+<ul class="checklist"><li>Pago protegido y retenido hasta completar la reserva</li><li>Devolución si la plaza no está libre</li><li>Contrato aceptado por ambas partes en la app</li><li>Teléfonos ocultos y chat interno</li><li>Reclamación desde la propia reserva</li><li>Factura de la comisión cuando la necesites</li></ul>
+</div></div></section>
 
-<details id="condiciones"><summary>📋 Condiciones</summary>
-<p>Aparca Aquí pone en contacto a propietarios y clientes y cobra una comisión del 15&nbsp;% del precio; el propietario recibe el 85&nbsp;%. El precio final se ve antes de confirmar, sin cargos ocultos, en la moneda de la plaza e impuestos incluidos en ese precio final. La factura de la comisión se emite según la normativa fiscal aplicable.</p>
-<p>Cancelaciones: por horas, más de 2 horas antes devolución completa y 2 horas o menos el 50&nbsp;%; por días/semanas/mes, más de 48 horas antes completa y 48 horas o menos el 50&nbsp;%. Si el propietario cancela o no confirma que la plaza está libre, devolución completa. Todo ello sin perjuicio de tus derechos como consumidor.</p>
-<p>Acordar o pagar fuera de la app hace perder las garantías de retención, devolución y fianza.</p></details>
+<section class="soft"><div class="wrap">
+<div class="section-head"><div class="kicker">Ejemplo sencillo</div><h2>Así se reparte una reserva</h2><p>Sin letra pequeña: el propietario pone el precio y Aparca Aquí cobra su comisión por el servicio.</p></div>
+<div class="example">
+<article class="card"><p>Reserva pagada por el conductor</p><div class="amount">20,00 €</div><p>Precio final conocido antes de confirmar.</p></article>
+<div class="arrow">→</div>
+<article class="card"><p>Recibe el propietario</p><div class="amount">17,00 €</div><p>El 85 %. Aparca Aquí recibe 3,00 €, el 15 %.</p></article>
+</div></div></section>
 
-<details id="reclamaciones"><summary>⚖️ Reclamaciones</summary>
-<p>En tu reserva pulsa <strong>«Reclamar»</strong>: mientras esté abierta, el dinero sigue retenido. También puedes escribir a <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a> indicando tu código de reserva.</p>
-<p>Como consumidor puedes usar además la hoja oficial de reclamaciones: en la Comunitat Valenciana, pidiéndola a hola@aparcaqui.es o en C. Virgen del Valle 2, 03006 Alicante, o acudiendo a la OMIC de tu localidad; si el servicio se prestó en Andalucía, te remitiremos la hoja de la Junta de Andalucía; en otra comunidad o país, la vía de consumo de tu lugar de residencia o del lugar de la plaza.</p></details>
 
-<details id="eliminar-cuenta"><summary>🗑️ Eliminar tu cuenta</summary>
-<p>Desde la app: Mi cuenta → Eliminar mi cuenta. O escribe a <a href="mailto:hola@aparcaqui.es?subject=Eliminar%20mi%20cuenta%20de%20Aparca%20Aqu%C3%AD">hola@aparcaqui.es</a> desde el correo de tu cuenta. Se borra o anonimiza tu perfil y tus plazas sin reservas; solo se conserva lo que exija la ley por reservas ya realizadas, reclamaciones o deuda pendiente.</p></details>
+<section id="publicar"><div class="wrap">
+<div class="section-head"><div class="kicker">Web y app conectadas</div><h2>Publica tu plaza desde aquí</h2><p>Usa el mismo correo que en la app. La plaza se guarda en el mismo servidor: si la publicas en la web aparece en la app, y si la publicas en la app aparece aquí.</p></div>
+<div class="publish">
+<div>
+<article class="card"><div class="icon">🔄</div><h3>Una sola cuenta, un solo servidor</h3><p>No hay dos listas separadas. Web y aplicación leen y publican en la misma base de datos de Aparca Aquí.</p><ul><li>Publicas en la web → se ve en la app.</li><li>Publicas en la app → se ve en la web.</li><li>La dirección exacta nunca se muestra en público.</li></ul></article>
+<div class="sync"><span style="font-size:1.7rem">✅</span><div><strong>Actualización automática</strong><span>Las plazas de abajo se refrescan solas cada 10 segundos.</span></div></div>
+</div>
+<form class="formcard" id="publishForm">
+<h3 style="margin-top:0;font-size:1.45rem">Datos de tu plaza</h3>
+<div class="formgrid">
+<div class="field"><label for="email">Tu correo</label><input id="email" type="email" required autocomplete="email" placeholder="tu@correo.es"></div>
+<div class="field"><label for="code">Código recibido por correo</label><input id="code" inputmode="numeric" autocomplete="one-time-code" placeholder="6 dígitos"></div>
+<div class="field"><label for="city">Ciudad *</label><input id="city" required placeholder="Alicante"></div>
+<div class="field"><label for="zone">Zona *</label><input id="zone" required placeholder="Centro"></div>
+<div class="field full"><label for="address">Dirección exacta * <small>(privada, no se publica)</small></label><input id="address" required placeholder="Calle y número"></div>
+<div class="field"><label for="type">Tipo de plaza</label><select id="type"><option value="coche_garaje">Garaje para coche</option><option value="moto">Moto</option><option value="calle">Calle / exterior</option></select></div>
+<div class="field"><label for="country">País</label><input id="country" value="España"></div>
+<div class="field"><label for="hour">Precio por hora</label><input id="hour" type="number" min="0" step="0.01" placeholder="2,00"></div>
+<div class="field"><label for="day">Precio por día</label><input id="day" type="number" min="0" step="0.01" placeholder="10,00"></div>
+<div class="field"><label for="week">Precio por semana</label><input id="week" type="number" min="0" step="0.01"></div>
+<div class="field"><label for="month">Precio por mes</label><input id="month" type="number" min="0" step="0.01"></div>
+<div class="field"><label for="currency">Moneda</label><select id="currency"><option>EUR</option><option>GBP</option><option>USD</option><option>CHF</option><option>PLN</option><option>SEK</option><option>DKK</option><option>NOK</option><option>CZK</option><option>HUF</option></select></div>
+<div class="field"><label for="deposit">Fianza llave/mando</label><input id="deposit" type="number" min="0" step="0.01" value="0"></div>
+<div class="field full"><label><input id="hasKey" type="checkbox" style="width:auto"> Hay llave o mando</label></div>
+<div class="field full"><label for="description">Descripción</label><textarea id="description" rows="3" placeholder="Tamaño, acceso, altura, vigilancia…"></textarea></div>
+</div>
+<button class="btn formbtn" type="button" id="sendCode">Enviarme el código por correo</button>
+<button class="btn formbtn" type="submit" id="publishBtn">Publicar mi plaza</button>
+<div class="status" id="formStatus">Primero pide el código, escríbelo y después pulsa «Publicar mi plaza».</div>
+</form>
+</div></div></section>
+
+<section class="soft" id="plazas"><div class="wrap">
+<div class="section-head"><div class="kicker">En directo desde el servidor</div><h2>Plazas publicadas</h2><p>Estas son las mismas plazas que se ven dentro de la aplicación.</p></div>
+<div class="spots" id="spotList"><div class="empty">Cargando plazas…</div></div>
+</div></section>
+<section id="descargar"><div class="wrap"><div class="download">
+<div class="kicker">Aplicación Android</div><h2>Entra en Aparca Aquí</h2>
+<p>Descarga la app en dos pasos, usando el mismo correo de Google en ambos. Primero únete al grupo y después pulsa el botón de Google Play.</p>
+<div class="actions">
+<a class="btn darkbtn" href="https://groups.google.com/g/testerspremium">1. Unirme al grupo</a>
+<a class="btn bluebtn" href="https://play.google.com/store/apps/details?id=es.aparcaaqui.app">2. 📱 Descargar en Google Play</a>
+</div></div></div></section>
+
+<section class="soft faq" id="preguntas"><div class="wrap">
+<div class="section-head"><div class="kicker">Preguntas frecuentes</div><h2>Antes de empezar</h2></div>
+<details><summary>¿Cuánto cuesta publicar mi plaza?</summary><p>Publicarla es gratis. Solo cuando se completa una reserva, Aparca Aquí cobra el 15 % y tú recibes el 85 %.</p></details>
+<details><summary>¿Puedo alquilar solo unas horas?</summary><p>Sí. Puedes ofrecer tu plaza por horas, días, semanas o meses, según te convenga.</p></details>
+<details><summary>¿Qué pasa si la plaza no está libre?</summary><p>El conductor puede reclamar desde la reserva y se le devuelve todo. Mientras la reclamación esté abierta, el dinero sigue retenido.</p></details>
+<details><summary>¿Entregáis factura?</summary><p>Sí, factura de nuestra comisión con IVA cuando la necesites. Aparca Aquí está dada de alta en Hacienda, epígrafe 845.</p></details>
+<details><summary>¿Se ve mi teléfono?</summary><p>No. Propietario y conductor se comunican por el chat interno y los teléfonos permanecen ocultos.</p></details>
+</div></section>
+
+<section class="legal"><div class="wrap">
+<div class="section-head"><div class="kicker">Información legal</div><h2>Privacidad, condiciones y reclamaciones</h2><p>Datos de la empresa y normas del servicio, accesibles sin descargar la aplicación.</p></div>
+<details id="privacidad"><summary>🔒 Privacidad</summary><p>Responsable: Francisco Javier Montilla Jiménez (Aparca Aquí), NIF 75752320A, epígrafe 845 (alta en Hacienda el 27/12/2026), C. Virgen del Valle 2, 03006 Alicante (España). Correo: <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a>.</p><p>Tratamos los datos de tu cuenta, tu plaza y tus reservas solo para prestar el servicio. Los datos de tarjeta los trata Stripe; no guardamos números de tarjeta. No vendemos tus datos ni los usamos para publicidad de terceros. Los teléfonos permanecen ocultos entre propietario y cliente.</p><p>Puedes pedir acceso, rectificación o borrado de tus datos escribiendo a hola@aparcaqui.es, y reclamar ante la Agencia Española de Protección de Datos.</p></details>
+<details id="condiciones"><summary>📋 Condiciones</summary><p>Aparca Aquí pone en contacto a propietarios y clientes y cobra una comisión del 15 % del precio; el propietario recibe el 85 %. El precio final se ve antes de confirmar, sin cargos ocultos, en la moneda de la plaza e impuestos incluidos en ese precio final. La factura de la comisión se emite según la normativa fiscal aplicable.</p><p>Cancelaciones: por horas, más de 2 horas antes devolución completa y 2 horas o menos el 50 %; por días/semanas/mes, más de 48 horas antes completa y 48 horas o menos el 50 %. Si el propietario cancela o no confirma que la plaza está libre, devolución completa. Todo ello sin perjuicio de tus derechos como consumidor.</p><p>Acordar o pagar fuera de la app hace perder las garantías de retención, devolución y fianza.</p></details>
+<details id="reclamaciones"><summary>⚖️ Reclamaciones</summary><p>En tu reserva pulsa <strong>«Reclamar»</strong>: mientras esté abierta, el dinero sigue retenido. También puedes escribir a <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a> indicando tu código de reserva.</p><p>Como consumidor puedes usar además la hoja oficial de reclamaciones: en la Comunitat Valenciana, pidiéndola a hola@aparcaqui.es o en C. Virgen del Valle 2, 03006 Alicante, o acudiendo a la OMIC de tu localidad; si el servicio se prestó en Andalucía, te remitiremos la hoja de la Junta de Andalucía; en otra comunidad o país, la vía de consumo de tu lugar de residencia o del lugar de la plaza.</p></details>
+<details id="eliminar-cuenta"><summary>🗑️ Eliminar tu cuenta</summary><p>Desde la app: Mi cuenta → Eliminar mi cuenta. O escribe a <a href="mailto:hola@aparcaqui.es?subject=Eliminar%20mi%20cuenta%20de%20Aparca%20Aqu%C3%AD">hola@aparcaqui.es</a> desde el correo de tu cuenta. Se borra o anonimiza tu perfil y tus plazas sin reservas; solo se conserva lo que exija la ley por reservas ya realizadas, reclamaciones o deuda pendiente.</p></details>
+</div></section>
 </main>
-<footer>Aparca Aquí · Francisco Javier Montilla Jiménez · NIF 75752320A · Epígrafe 845 · C. Virgen del Valle 2, 03006 Alicante · <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a><br>
-<a href="#privacidad">Privacidad</a> · <a href="#condiciones">Condiciones</a> · <a href="#reclamaciones">Reclamaciones</a> · <a href="#eliminar-cuenta">Eliminar cuenta</a></footer>
+
+<footer><div class="wrap footer-grid">
+<div><a class="brand" href="#"><span class="mark">P</span> Aparca Aquí</a><p>Plazas de garaje de particulares por horas, días, semanas y meses.</p></div>
+<div><strong>Empresa</strong><p>Francisco Javier Montilla Jiménez<br>NIF 75752320A · Epígrafe 845<br>C. Virgen del Valle 2, 03006 Alicante</p></div>
+<div><strong>Contacto y legal</strong><p><a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a><br><a href="#privacidad">Privacidad</a> · <a href="#condiciones">Condiciones</a><br><a href="#reclamaciones">Reclamaciones</a> · <a href="#eliminar-cuenta">Eliminar cuenta</a></p></div>
+</div></footer>
+<a class="sticky" href="#descargar">📱 Descargar Aparca Aquí</a>
+
+<script>
+const SUPABASE_URL='https://urfmwerztneavsjicqmd.supabase.co';
+const SUPABASE_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVyZm13ZXJ6dG5lYXZzamljcW1kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc5NTU3OTUsImV4cCI6MjExMzUzMTc5NX0.RsTXZyPMzL0jyalyFj-FBhSoMTXauxUM1_kg1zWTxQw';
+const $=id=>document.getElementById(id);
+const status=(msg,type='')=>{const e=$('formStatus');e.textContent=msg;e.className='status '+type};
+const cents=id=>{const v=parseFloat($(id).value.replace(',','.'));return Number.isFinite(v)&&v>0?Math.round(v*100):null};
+async function api(path,options={},token=''){
+ const r=await fetch(SUPABASE_URL+path,{...options,headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+(token||SUPABASE_KEY),'Content-Type':'application/json',...(options.headers||{})}});
+ const text=await r.text();let data=null;try{data=text?JSON.parse(text):null}catch(e){data=text}
+ if(!r.ok)throw new Error((data&&(data.msg||data.message||data.error_description||data.error))||'No se pudo completar. Inténtalo otra vez.');
+ return data;
+}
+$('sendCode').addEventListener('click',async()=>{
+ const email=$('email').value.trim();if(!email)return status('Escribe tu correo primero.','err');
+ $('sendCode').disabled=true;status('Enviando el código…');
+ try{await api('/auth/v1/otp',{method:'POST',body:JSON.stringify({email,create_user:true})});status('Código enviado. Revisa tu correo y escríbelo arriba.','ok');$('code').focus()}
+ catch(e){status(e.message,'err')}finally{$('sendCode').disabled=false}
+});
+$('publishForm').addEventListener('submit',async(ev)=>{
+ ev.preventDefault();
+ const email=$('email').value.trim(),code=$('code').value.trim();
+ if(!email||!code)return status('Escribe tu correo y el código recibido.','err');
+ if(!cents('hour')&&!cents('day')&&!cents('week')&&!cents('month'))return status('Pon al menos un precio.','err');
+ $('publishBtn').disabled=true;status('Comprobando el código y publicando…');
+ try{
+  const session=await api('/auth/v1/verify',{method:'POST',body:JSON.stringify({type:'email',email,token:code})});
+  const token=session.access_token;if(!token)throw new Error('El código no es válido o ha caducado.');
+  try{await api('/rest/v1/rpc/accept_legal',{method:'POST',body:JSON.stringify({p_version:'2026-12-27'})},token)}catch(e){}
+  const type=$('type').value;
+  await api('/rest/v1/rpc/publish_spot',{method:'POST',body:JSON.stringify({
+   p_title:$('city').value.trim()+' · '+$('zone').value.trim(),p_description:$('description').value.trim(),
+   p_spot_type:type,p_vehicle_type:type==='moto'?'moto':'coche',p_is_covered:type!=='calle',
+   p_city:$('city').value.trim(),p_zone:$('zone').value.trim(),p_postal_code:'',p_address_exact:$('address').value.trim(),
+   p_lat:null,p_lng:null,p_photo_paths:[],p_price_hour_cents:cents('hour'),p_price_day_cents:cents('day'),
+   p_price_week_cents:cents('week'),p_price_month_cents:cents('month'),p_has_key:$('hasKey').checked,
+   p_deposit_cents:$('hasKey').checked?(cents('deposit')||0):0,p_schedule:{},p_currency:$('currency').value,
+   p_country:$('country').value.trim()||'España'})},token);
+  status('✅ Plaza publicada. Ya se ve en la web y en la app.','ok');await loadSpots();
+  document.getElementById('plazas').scrollIntoView({behavior:'smooth'});
+ }catch(e){status(e.message,'err')}finally{$('publishBtn').disabled=false}
+});
+const money=(c,cur)=>c?new Intl.NumberFormat('es-ES',{style:'currency',currency:cur||'EUR'}).format(c/100):'';
+async function loadSpots(){
+ try{
+  const rows=await api('/rest/v1/public_spots?select=*&order=created_at.desc&limit=30');
+  $('spotList').innerHTML=rows.length?rows.map(r=>{
+   const prices=[r.price_hour_cents?money(r.price_hour_cents,r.currency)+'/hora':'',r.price_day_cents?money(r.price_day_cents,r.currency)+'/día':'',r.price_week_cents?money(r.price_week_cents,r.currency)+'/semana':'',r.price_month_cents?money(r.price_month_cents,r.currency)+'/mes':''].filter(Boolean).join(' · ');
+   const esc=v=>String(v||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+   return `<article class="spotcard"><h3>🅿️ ${esc(r.city)} · ${esc(r.zone)}</h3><p>${esc(r.description||'Plaza disponible en Aparca Aquí.')}</p><div class="spotprice">${esc(prices)}</div><p>${esc(r.country||'España')} · Visible también en la app</p></article>`}).join('')
+  :'<div class="empty">Todavía no hay plazas publicadas. Publica la primera desde el formulario.</div>';
+ }catch(e){$('spotList').innerHTML='<div class="empty">No se pudieron cargar las plazas ahora. Vuelve a intentarlo en unos segundos.</div>'}
+}
+loadSpots();setInterval(loadSpots,10000);
+</script>
 </body></html>
