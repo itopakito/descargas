@@ -11,7 +11,7 @@ a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
 .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
 .nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:900;font-size:1.25rem;letter-spacing:-.02em}
-.mark{width:42px;height:42px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:1.45rem;font-weight:900;box-shadow:0 6px 18px rgba(11,110,79,.25)}
+.logoimg{width:46px;height:46px;border-radius:12px;box-shadow:0 6px 18px rgba(11,110,79,.25);flex:none}.applogo{display:flex;align-items:center;gap:9px;font-weight:850;opacity:1}.applogo .logoimg{width:38px;height:38px}footer .logoimg{width:52px;height:52px}
 .links{display:flex;gap:24px;align-items:center;font-weight:650;color:#33463d}.links a{text-decoration:none}.links a:hover{color:var(--green)}
 .navcta{background:var(--dark);color:#fff!important;padding:10px 17px;border-radius:999px}
 .hero{background:radial-gradient(circle at 85% 15%,rgba(255,210,63,.28),transparent 28%),linear-gradient(145deg,#082f24,#0b6e4f 62%,#12805d);color:#fff;overflow:hidden}
@@ -57,8 +57,8 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 @media(max-width:850px){.links a:not(.navcta){display:none}.hero-grid{grid-template-columns:1fr;padding:52px 0 60px}.phone{transform:none}.grid2,.grid3,.grid4,.band,.footer-grid{grid-template-columns:1fr}.example{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}section{padding:56px 0}.band,.download{padding:30px 22px}.sticky{display:block}}
 </style></head><body>
 <header class="top"><div class="wrap nav">
-<a class="brand" href="#"><span class="mark">P</span> Aparca Aquí</a>
-<nav class="links"><a href="#como-funciona">Cómo funciona</a><a href="#publicar">Publicar plaza</a><a href="#plazas">Plazas</a><a href="#seguridad">Seguridad</a><a href="#preguntas">Preguntas</a><a class="navcta" href="#descargar">Descargar app</a></nav>
+<a class="brand" href="#"><svg class="logoimg" viewBox="0 0 108 108" aria-label="Logotipo Aparca Aquí"><rect width="108" height="108" rx="24" fill="#0b2e35"/><path d="M0 68 L108 48 V84 Q108 108 84 108 H24 Q0 108 0 84Z" fill="#0b7a68"/><path d="M54 12 C38 12 26 24 26 39 C26 60 54 94 54 94 C54 94 82 60 82 39 C82 24 70 12 54 12z" fill="#ffb703"/><path d="M44 26h13c8 0 13 5 13 12s-5 12-13 12h-5v14h-8zM52 33v10h5c3 0 5-2 5-5s-2-5-5-5z" fill="#0b2e35"/></svg> Aparca Aquí</a>
+<nav class="links"><a href="#como-funciona">Cómo funciona</a><a href="#mi-cuenta">Mi cuenta</a><a href="#publicar">Publicar plaza</a><a href="#plazas">Plazas</a><a href="#seguridad">Seguridad</a><a href="#preguntas">Preguntas</a><a class="navcta" href="#descargar">Descargar app</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap hero-grid">
@@ -70,7 +70,7 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 <div class="trust"><span>✓ Publicar es gratis</span><span>✓ Precio cerrado</span><span>✓ Teléfonos ocultos</span><span>✓ Factura de la comisión</span></div>
 </div>
 <div class="phone" aria-label="Vista de ejemplo de la aplicación Aparca Aquí"><div class="screen">
-<div class="apphead"><small>🅿️ Aparca Aquí</small><strong>¿Dónde quieres aparcar?</strong></div>
+<div class="apphead"><small class="applogo"><svg class="logoimg" viewBox="0 0 108 108" aria-label="Logotipo Aparca Aquí"><rect width="108" height="108" rx="24" fill="#0b2e35"/><path d="M0 68 L108 48 V84 Q108 108 84 108 H24 Q0 108 0 84Z" fill="#0b7a68"/><path d="M54 12 C38 12 26 24 26 39 C26 60 54 94 54 94 C54 94 82 60 82 39 C82 24 70 12 54 12z" fill="#ffb703"/><path d="M44 26h13c8 0 13 5 13 12s-5 12-13 12h-5v14h-8zM52 33v10h5c3 0 5-2 5-5s-2-5-5-5z" fill="#0b2e35"/></svg> Aparca Aquí</small><strong>¿Dónde quieres aparcar?</strong></div>
 <div class="search">🔍 Busca una zona o dirección</div>
 <div class="spot"><div class="spot-top"><b>Plaza amplia en garaje</b><span class="price">3 €/hora</span></div><div class="meta">Acceso con mando · Coche grande</div><div class="tags"><span class="tag">Por horas</span><span class="tag">Por días</span><span class="tag">Precio cerrado</span></div></div>
 <div class="spot"><div class="spot-top"><b>Plaza cerca del centro</b><span class="price">12 €/día</span></div><div class="meta">Entrada independiente · Vigilancia</div><div class="tags"><span class="tag">Por días</span><span class="tag">Por meses</span></div></div>
@@ -109,6 +109,25 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 </div></div></section>
 
 
+<section id="mi-cuenta" class="soft"><div class="wrap">
+<div class="section-head"><div class="kicker">Registro y acceso</div><h2>Mi cuenta</h2><p>Regístrate o entra con tu correo y un código. Es la misma cuenta de la app: verás tus datos, tus plazas, lo que has alquilado y lo que tienes en alquiler.</p></div>
+<div class="publish">
+<form class="formcard" id="loginForm"><h3 style="margin-top:0">Entrar / registrarme</h3>
+<div class="field"><label for="loginEmail">Tu correo</label><input id="loginEmail" type="email" required autocomplete="email" placeholder="tu@correo.es"></div>
+<div class="field" style="margin-top:12px"><label for="loginCode">Código recibido por correo</label><input id="loginCode" inputmode="numeric" autocomplete="one-time-code" placeholder="6 dígitos"></div>
+<button class="btn formbtn" type="button" id="sendLoginCode">Enviarme el código</button>
+<button class="btn formbtn" type="submit">Entrar en Mi cuenta</button>
+<div class="status" id="loginStatus">Sin contraseñas: te enviamos un código a tu correo.</div></form>
+<div class="formcard" id="accountPanel"><h3 style="margin-top:0">Tus datos</h3><div id="accountData"><p>Entra para ver y guardar tus datos.</p></div>
+<div id="accountActions" style="display:none"><div class="field"><label for="displayName">Tu nombre</label><input id="displayName" placeholder="Nombre y apellidos"></div>
+<button class="btn formbtn" id="saveProfile" type="button">Guardar mis datos</button>
+<button class="btn formbtn" id="logout" type="button" style="background:#33463d">Cerrar sesión</button></div></div>
+</div>
+<div id="myArea" style="display:none;margin-top:28px">
+<h3 style="font-size:1.6rem">Mis plazas</h3><div class="spots" id="mySpots"></div>
+<h3 style="font-size:1.6rem;margin-top:34px">Plazas que he alquilado</h3><div class="spots" id="myRentals"></div>
+<h3 style="font-size:1.6rem;margin-top:34px">Reservas de mis plazas en alquiler</h3><div class="spots" id="myBookings"></div>
+</div></div></section>
 <section id="publicar"><div class="wrap">
 <div class="section-head"><div class="kicker">Web y app conectadas</div><h2>Publica tu plaza desde aquí</h2><p>Usa el mismo correo que en la app. La plaza se guarda en el mismo servidor: si la publicas en la web aparece en la app, y si la publicas en la app aparece aquí.</p></div>
 <div class="publish">
@@ -172,7 +191,7 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 </main>
 
 <footer><div class="wrap footer-grid">
-<div><a class="brand" href="#"><span class="mark">P</span> Aparca Aquí</a><p>Plazas de garaje de particulares por horas, días, semanas y meses.</p></div>
+<div><a class="brand" href="#"><svg class="logoimg" viewBox="0 0 108 108" aria-label="Logotipo Aparca Aquí"><rect width="108" height="108" rx="24" fill="#0b2e35"/><path d="M0 68 L108 48 V84 Q108 108 84 108 H24 Q0 108 0 84Z" fill="#0b7a68"/><path d="M54 12 C38 12 26 24 26 39 C26 60 54 94 54 94 C54 94 82 60 82 39 C82 24 70 12 54 12z" fill="#ffb703"/><path d="M44 26h13c8 0 13 5 13 12s-5 12-13 12h-5v14h-8zM52 33v10h5c3 0 5-2 5-5s-2-5-5-5z" fill="#0b2e35"/></svg> Aparca Aquí</a><p>Plazas de garaje de particulares por horas, días, semanas y meses.</p></div>
 <div><strong>Empresa</strong><p>Francisco Javier Montilla Jiménez<br>NIF 75752320A · Epígrafe 845<br>C. Virgen del Valle 2, 03006 Alicante</p></div>
 <div><strong>Contacto y legal</strong><p><a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a><br><a href="#privacidad">Privacidad</a> · <a href="#condiciones">Condiciones</a><br><a href="#reclamaciones">Reclamaciones</a> · <a href="#eliminar-cuenta">Eliminar cuenta</a></p></div>
 </div></footer>
@@ -226,10 +245,45 @@ async function loadSpots(){
   $('spotList').innerHTML=rows.length?rows.map(r=>{
    const prices=[r.price_hour_cents?money(r.price_hour_cents,r.currency)+'/hora':'',r.price_day_cents?money(r.price_day_cents,r.currency)+'/día':'',r.price_week_cents?money(r.price_week_cents,r.currency)+'/semana':'',r.price_month_cents?money(r.price_month_cents,r.currency)+'/mes':''].filter(Boolean).join(' · ');
    const esc=v=>String(v||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-   return `<article class="spotcard"><h3>🅿️ ${esc(r.city)} · ${esc(r.zone)}</h3><p>${esc(r.description||'Plaza disponible en Aparca Aquí.')}</p><div class="spotprice">${esc(prices)}</div><p>${esc(r.country||'España')} · Visible también en la app</p></article>`}).join('')
+   return `<article class="spotcard"><h3>${esc(r.city)} · ${esc(r.zone)}</h3><p>${esc(r.description||'Plaza disponible en Aparca Aquí.')}</p><div class="spotprice">${esc(prices)}</div><p>${esc(r.country||'España')} · Visible también en la app</p></article>`}).join('')
   :'<div class="empty">Todavía no hay plazas publicadas. Publica la primera desde el formulario.</div>';
  }catch(e){$('spotList').innerHTML='<div class="empty">No se pudieron cargar las plazas ahora. Vuelve a intentarlo en unos segundos.</div>'}
 }
+
+// Mi cuenta: misma sesión/cuenta que la app
+let session=null;try{session=JSON.parse(localStorage.getItem('aparca_session')||'null')}catch(e){}
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lstatus=(m,t='')=>{const e=$('loginStatus');e.textContent=m;e.className='status '+t};
+const fmtDate=v=>v?new Intl.DateTimeFormat('es-ES',{dateStyle:'medium',timeStyle:'short'}).format(new Date(v)):'—';
+const stateName=v=>({'pendiente_confirmacion_propietario':'Esperando confirmación del propietario','confirmada':'Confirmada','en_curso':'En curso','completada':'Completada','cancelada_cliente':'Cancelada por el cliente','cancelada_propietario':'Cancelada por el propietario','expirada_sin_confirmacion':'Caducada sin confirmación','plaza_no_libre':'Plaza no libre','no_show':'No se presentó','reclamada':'Reclamada','fuerza_mayor':'Fuerza mayor'}[v]||v);
+function keyState(b){if(!b.deposit_cents)return 'Sin llave/mando ni fianza';let x=[];x.push('Fianza: '+money(b.deposit_cents,b.currency));x.push('Entrega llave/mando: '+(b.key_delivered_owner_at||b.key_delivered_client_at?'confirmada':'pendiente'));x.push('Devolución llave/mando: '+(b.key_returned_owner_at||b.key_returned_client_at?'confirmada':'pendiente'));return x.join(' · ')}
+async function loadAccount(){
+ if(!session?.access_token)return;
+ try{
+  const user=await api('/auth/v1/user',{},session.access_token);session.user=user;
+  let prof=await api('/rest/v1/profiles?select=*&id=eq.'+user.id,{},session.access_token);
+  if(!prof.length){await api('/rest/v1/profiles',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({id:user.id,email:user.email,display_name:''})},session.access_token);prof=await api('/rest/v1/profiles?select=*&id=eq.'+user.id,{},session.access_token)}
+  const pr=prof[0]||{};$('displayName').value=pr.display_name||'';
+  $('accountData').innerHTML=`<p><strong>Correo:</strong> ${esc(user.email)}</p><p><strong>Teléfono:</strong> ${esc(pr.phone_e164||'Sin añadir')} ${pr.phone_verified_at?'✅ verificado':''}</p><p><strong>Valoración:</strong> ${esc(pr.rating_avg||0)} ★ (${esc(pr.rating_count||0)})</p><p><strong>Cuenta creada:</strong> ${fmtDate(pr.created_at||user.created_at)}</p>`;
+  $('accountActions').style.display='block';$('myArea').style.display='block';
+  const [spots,bookings,pub]=await Promise.all([
+   api('/rest/v1/spots?select=*&owner_id=eq.'+user.id+'&order=created_at.desc',{},session.access_token),
+   api('/rest/v1/bookings?select=*&order=starts_at.desc',{},session.access_token),
+   api('/rest/v1/public_spots?select=id,title,city,zone',{},session.access_token)]);
+  const titles=Object.fromEntries(pub.map(x=>[x.id,x.title||(x.city+' · '+x.zone)]));spots.forEach(x=>titles[x.id]=x.title);
+  $('mySpots').innerHTML=spots.length?spots.map(r=>`<article class="spotcard"><h3>${esc(r.title)}</h3><p>${esc(r.city)} · ${esc(r.zone)}<br><small>Dirección privada: ${esc(r.address_exact)}</small></p><p><strong>Estado:</strong> ${r.is_blocked?'Bloqueada':r.is_active?'Activa en alquiler':'Pausada'}</p><p><strong>Llave/mando:</strong> ${r.has_key?'Sí':'No'} · <strong>Fianza:</strong> ${money(r.deposit_cents,r.currency)||'0 €'}</p><div class="spotprice">${[r.price_hour_cents?money(r.price_hour_cents,r.currency)+'/hora':'',r.price_day_cents?money(r.price_day_cents,r.currency)+'/día':'',r.price_month_cents?money(r.price_month_cents,r.currency)+'/mes':''].filter(Boolean).join(' · ')}</div></article>`).join(''):'<div class="empty">Aún no tienes plazas publicadas.</div>';
+  const card=b=>`<article class="spotcard"><h3>${esc(titles[b.spot_id]||'Plaza Aparca Aquí')}</h3><p><strong>Código:</strong> ${esc(b.code)}<br><strong>Estado:</strong> ${esc(stateName(b.status))}</p><p><strong>Desde:</strong> ${fmtDate(b.starts_at)}<br><strong>Hasta:</strong> ${fmtDate(b.ends_at)}</p><p><strong>Vehículo:</strong> ${esc(b.vehicle_type)} · ${esc(b.plate)}</p><p><strong>Precio:</strong> ${money(b.price_cents,b.currency)}${b.refund_cents?' · Devuelto: '+money(b.refund_cents,b.currency):''}${b.extra_cents?' · Tiempo extra: '+money(b.extra_cents,b.currency):''}</p><p><strong>Llave/mando y fianza:</strong><br>${esc(keyState(b))}</p></article>`;
+  const rentals=bookings.filter(b=>b.client_id===user.id),owned=bookings.filter(b=>b.owner_id===user.id);
+  $('myRentals').innerHTML=rentals.length?rentals.map(card).join(''):'<div class="empty">Aún no has alquilado ninguna plaza.</div>';
+  $('myBookings').innerHTML=owned.length?owned.map(card).join(''):'<div class="empty">Aún no hay reservas de tus plazas.</div>';
+  lstatus('✅ Sesión iniciada. Tus datos están actualizados.','ok');
+ }catch(e){lstatus(e.message,'err')}
+}
+$('sendLoginCode').addEventListener('click',async()=>{const email=$('loginEmail').value.trim();if(!email)return lstatus('Escribe tu correo.','err');try{await api('/auth/v1/otp',{method:'POST',body:JSON.stringify({email,create_user:true})});lstatus('Código enviado. Revisa tu correo.','ok');$('loginCode').focus()}catch(e){lstatus(e.message,'err')}});
+$('loginForm').addEventListener('submit',async ev=>{ev.preventDefault();try{session=await api('/auth/v1/verify',{method:'POST',body:JSON.stringify({type:'email',email:$('loginEmail').value.trim(),token:$('loginCode').value.trim()})});localStorage.setItem('aparca_session',JSON.stringify(session));await loadAccount()}catch(e){lstatus(e.message,'err')}});
+$('saveProfile').addEventListener('click',async()=>{try{await api('/rest/v1/profiles?id=eq.'+session.user.id,{method:'PATCH',body:JSON.stringify({display_name:$('displayName').value.trim()})},session.access_token);lstatus('✅ Datos guardados.','ok')}catch(e){lstatus(e.message,'err')}});
+$('logout').addEventListener('click',()=>{localStorage.removeItem('aparca_session');location.reload()});
+loadAccount();
 loadSpots();setInterval(loadSpots,10000);
 </script>
 </body></html>
