@@ -4,6 +4,7 @@
 <title>Aparca Aquí — Alquila plazas de garaje de particulares</title>
 <meta name="description" content="Aparca Aquí conecta propietarios de plazas de garaje con conductores. Alquiler por horas, días, semanas y meses en España y fuera. Empresa dada de alta, con factura de la comisión.">
 <meta name="theme-color" content="#0b3d2e">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4537714551360790" crossorigin="anonymous"></script>
 <style>
 :root{--green:#0b6e4f;--dark:#0b3d2e;--ink:#14231d;--muted:#5b6b64;--line:#dfe8e3;--soft:#f3f7f5;--yellow:#ffd23f;--blue:#2456c8}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
@@ -45,6 +46,7 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.035em;margin
 .faq details,.legal details{background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px 22px;margin:12px 0}
 summary{font-weight:850;cursor:pointer;font-size:1.05rem}details p{color:var(--muted)}
 footer{background:#071f18;color:#cfe2da;padding:48px 0 100px}.footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:34px}footer a{color:#fff;text-decoration:none}footer p{color:#a9c4b9}
+.adslot{display:none;max-width:728px;margin:0 auto;padding:18px 20px 4px;text-align:center}.adslot small{display:block;color:var(--muted);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.adslot ins{display:block;max-height:90px;overflow:hidden}
 .sticky{display:none;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;background:var(--dark);color:#fff;text-align:center;text-decoration:none;font-weight:900;border-radius:16px;padding:16px;box-shadow:0 14px 35px rgba(0,0,0,.28)}
 
 .publish{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}.formcard{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 14px 38px rgba(20,35,29,.07)}
@@ -95,6 +97,8 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 <article class="card"><div class="number">4</div><h3>Termina tranquilo</h3><p>Al finalizar, se libera el pago: 85 % para el propietario y 15 % para Aparca Aquí.</p></article>
 </div></div></section>
 
+<!-- Publicidad AdSense activada 27/12/2026 (ca-pub-4537714551360790): código en el head; hueco manual sin bloque, se elimina solo. -->
+<div class="adslot" id="adSlot" aria-label="Publicidad"><small>Publicidad</small><ins class="adsbygoogle" style="display:block" data-ad-format="horizontal" data-full-width-responsive="true"></ins></div>
 <section id="seguridad"><div class="wrap"><div class="band">
 <div><div class="kicker" style="color:var(--yellow)">Confianza y respaldo</div><h2>Una empresa seria, no un anuncio suelto.</h2><p>Aparca Aquí es una actividad dada de alta en Hacienda desde el 27/12/2026, epígrafe 845. Si la necesitas, entregamos factura de nuestra comisión con IVA.</p></div>
 <ul class="checklist"><li>Pago protegido y retenido hasta completar la reserva</li><li>Devolución si la plaza no está libre</li><li>Contrato aceptado por ambas partes en la app</li><li>Teléfonos ocultos y chat interno</li><li>Reclamación desde la propia reserva</li><li>Factura de la comisión cuando la necesites</li></ul>
@@ -110,14 +114,16 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 
 
 <section id="mi-cuenta" class="soft"><div class="wrap">
-<div class="section-head"><div class="kicker">Registro y acceso</div><h2>Mi cuenta</h2><p>Regístrate o entra con tu correo y un código. Es la misma cuenta de la app: verás tus datos, tus plazas, lo que has alquilado y lo que tienes en alquiler.</p></div>
+<div class="section-head"><div class="kicker">Registro y acceso</div><h2>Mi cuenta</h2><p>Regístrate o entra con Google, o con tu correo y un código. Es la misma cuenta de la app: verás tus datos, tus plazas, lo que has alquilado y lo que tienes en alquiler.</p></div>
 <div class="publish">
 <form class="formcard" id="loginForm"><h3 style="margin-top:0">Entrar / registrarme</h3>
+<button class="btn formbtn" type="button" id="googleLogin" style="background:#fff;color:#17262a;border:2px solid #d7e0dc;font-size:1.05rem"><span aria-hidden="true" style="font-weight:900;color:#4285f4">G</span>&nbsp; Continuar con Google</button>
+<div style="display:flex;align-items:center;gap:12px;margin:16px 0 4px;color:#5f7074"><span style="height:1px;background:#d7e0dc;flex:1"></span><span>o con tu correo</span><span style="height:1px;background:#d7e0dc;flex:1"></span></div>
 <div class="field"><label for="loginEmail">Tu correo</label><input id="loginEmail" type="email" required autocomplete="email" placeholder="tu@correo.es"></div>
 <div class="field" style="margin-top:12px"><label for="loginCode">Código recibido por correo</label><input id="loginCode" inputmode="numeric" autocomplete="one-time-code" placeholder="6 dígitos"></div>
 <button class="btn formbtn" type="button" id="sendLoginCode">Enviarme el código</button>
 <button class="btn formbtn" type="submit">Entrar en Mi cuenta</button>
-<div class="status" id="loginStatus">Sin contraseñas: te enviamos un código a tu correo.</div></form>
+<div class="status" id="loginStatus">Con Google entras en un toque. Sin contraseñas: también podemos enviarte un código.</div></form>
 <div class="formcard" id="accountPanel"><h3 style="margin-top:0">Tus datos</h3><div id="accountData"><p>Entra para ver y guardar tus datos.</p></div>
 <div id="accountActions" style="display:none"><div class="field"><label for="displayName">Tu nombre</label><input id="displayName" placeholder="Nombre y apellidos"></div>
 <button class="btn formbtn" id="saveProfile" type="button">Guardar mis datos</button>
@@ -137,6 +143,8 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 </div>
 <form class="formcard" id="publishForm">
 <h3 style="margin-top:0;font-size:1.45rem">Datos de tu plaza</h3>
+<button class="btn formbtn" type="button" id="googlePublish" style="background:#fff;color:#17262a;border:2px solid #d7e0dc"><span aria-hidden="true" style="font-weight:900;color:#4285f4">G</span>&nbsp; Entrar con Google para publicar</button>
+<div class="status" id="googlePublishStatus">Si ya has entrado con Google, no necesitas código para publicar.</div>
 <div class="formgrid">
 <div class="field"><label for="email">Tu correo</label><input id="email" type="email" required autocomplete="email" placeholder="tu@correo.es"></div>
 <div class="field"><label for="code">Código recibido por correo</label><input id="code" inputmode="numeric" autocomplete="one-time-code" placeholder="6 dígitos"></div>
@@ -156,7 +164,7 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 </div>
 <button class="btn formbtn" type="button" id="sendCode">Enviarme el código por correo</button>
 <button class="btn formbtn" type="submit" id="publishBtn">Publicar mi plaza</button>
-<div class="status" id="formStatus">Primero pide el código, escríbelo y después pulsa «Publicar mi plaza».</div>
+<div class="status" id="formStatus">Entra con Google o pide el código por correo; después pulsa «Publicar mi plaza».</div>
 </form>
 </div></div></section>
 
@@ -183,7 +191,7 @@ input,select,textarea{width:100%;border:1px solid #cbd9d1;border-radius:12px;pad
 
 <section class="legal"><div class="wrap">
 <div class="section-head"><div class="kicker">Información legal</div><h2>Privacidad, condiciones y reclamaciones</h2><p>Datos de la empresa y normas del servicio, accesibles sin descargar la aplicación.</p></div>
-<details id="privacidad"><summary>🔒 Privacidad</summary><p>Responsable: Francisco Javier Montilla Jiménez (Aparca Aquí), NIF 75752320A, epígrafe 845 (alta en Hacienda el 27/12/2026), C. Virgen del Valle 2, 03006 Alicante (España). Correo: <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a>.</p><p>Tratamos los datos de tu cuenta, tu plaza y tus reservas solo para prestar el servicio. Los datos de tarjeta los trata Stripe; no guardamos números de tarjeta. No vendemos tus datos ni los usamos para publicidad de terceros. Los teléfonos permanecen ocultos entre propietario y cliente.</p><p>Puedes pedir acceso, rectificación o borrado de tus datos escribiendo a hola@aparcaqui.es, y reclamar ante la Agencia Española de Protección de Datos.</p></details>
+<details id="privacidad"><summary>🔒 Privacidad</summary><p>Responsable: Francisco Javier Montilla Jiménez (Aparca Aquí), NIF 75752320A, epígrafe 845 (alta en Hacienda el 27/12/2026), C. Virgen del Valle 2, 03006 Alicante (España). Correo: <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a>.</p><p>Tratamos los datos de tu cuenta, tu plaza y tus reservas solo para prestar el servicio. Si entras con Google, recibimos de Google tu correo y tu nombre para crear o abrir tu misma cuenta de Aparca Aquí. Los datos de tarjeta los trata Stripe; no guardamos números de tarjeta. No vendemos tus datos. Esta web muestra publicidad de Google (AdSense): Google puede usar cookies o identificadores para mostrar y medir los anuncios, solo con el consentimiento que te pida el aviso de cookies, y puedes cambiar tu elección en ese mismo aviso. Los teléfonos permanecen ocultos entre propietario y cliente.</p><p>Puedes pedir acceso, rectificación o borrado de tus datos escribiendo a hola@aparcaqui.es, y reclamar ante la Agencia Española de Protección de Datos.</p></details>
 <details id="condiciones"><summary>📋 Condiciones</summary><p>Aparca Aquí pone en contacto a propietarios y clientes y cobra una comisión del 15 % del precio; el propietario recibe el 85 %. El precio final se ve antes de confirmar, sin cargos ocultos, en la moneda de la plaza e impuestos incluidos en ese precio final. La factura de la comisión se emite según la normativa fiscal aplicable.</p><p>Cancelaciones: por horas, más de 2 horas antes devolución completa y 2 horas o menos el 50 %; por días/semanas/mes, más de 48 horas antes completa y 48 horas o menos el 50 %. Si el propietario cancela o no confirma que la plaza está libre, devolución completa. Todo ello sin perjuicio de tus derechos como consumidor.</p><p>Acordar o pagar fuera de la app hace perder las garantías de retención, devolución y fianza.</p></details>
 <details id="reclamaciones"><summary>⚖️ Reclamaciones</summary><p>En tu reserva pulsa <strong>«Reclamar»</strong>: mientras esté abierta, el dinero sigue retenido. También puedes escribir a <a href="mailto:hola@aparcaqui.es">hola@aparcaqui.es</a> indicando tu código de reserva.</p><p>Como consumidor puedes usar además la hoja oficial de reclamaciones: en la Comunitat Valenciana, pidiéndola a hola@aparcaqui.es o en C. Virgen del Valle 2, 03006 Alicante, o acudiendo a la OMIC de tu localidad; si el servicio se prestó en Andalucía, te remitiremos la hoja de la Junta de Andalucía; en otra comunidad o país, la vía de consumo de tu lugar de residencia o del lugar de la plaza.</p></details>
 <details id="eliminar-cuenta"><summary>🗑️ Eliminar tu cuenta</summary><p>Desde la app: Mi cuenta → Eliminar mi cuenta. O escribe a <a href="mailto:hola@aparcaqui.es?subject=Eliminar%20mi%20cuenta%20de%20Aparca%20Aqu%C3%AD">hola@aparcaqui.es</a> desde el correo de tu cuenta. Se borra o anonimiza tu perfil y tus plazas sin reservas; solo se conserva lo que exija la ley por reservas ya realizadas, reclamaciones o deuda pendiente.</p></details>
@@ -209,6 +217,25 @@ async function api(path,options={},token=''){
  if(!r.ok)throw new Error((data&&(data.msg||data.message||data.error_description||data.error))||'No se pudo completar. Inténtalo otra vez.');
  return data;
 }
+function googleSignIn(){
+ const back=location.origin+location.pathname;
+ location.href=SUPABASE_URL+'/auth/v1/authorize?provider=google&redirect_to='+encodeURIComponent(back);
+}
+function captureGoogleSession(){
+ if(!location.hash||location.hash.length<2)return false;
+ const p=new URLSearchParams(location.hash.slice(1));
+ const error=p.get('error_description')||p.get('error');
+ if(error){history.replaceState(null,'',location.pathname+'#mi-cuenta');setTimeout(()=>lstatus('No se completó la entrada con Google. Inténtalo otra vez o entra con tu correo.','err'),0);return false}
+ const access=p.get('access_token'),refresh=p.get('refresh_token');
+ if(!access||!refresh)return false;
+ const expiresIn=Number(p.get('expires_in')||3600);
+ session={access_token:access,refresh_token:refresh,token_type:p.get('token_type')||'bearer',expires_in:expiresIn,expires_at:Number(p.get('expires_at')||Math.floor(Date.now()/1000)+expiresIn)};
+ localStorage.setItem('aparca_session',JSON.stringify(session));
+ history.replaceState(null,'',location.pathname+'#mi-cuenta');
+ return true;
+}
+$('googleLogin').addEventListener('click',googleSignIn);
+$('googlePublish').addEventListener('click',googleSignIn);
 $('sendCode').addEventListener('click',async()=>{
  const email=$('email').value.trim();if(!email)return status('Escribe tu correo primero.','err');
  $('sendCode').disabled=true;status('Enviando el código…');
@@ -218,11 +245,11 @@ $('sendCode').addEventListener('click',async()=>{
 $('publishForm').addEventListener('submit',async(ev)=>{
  ev.preventDefault();
  const email=$('email').value.trim(),code=$('code').value.trim();
- if(!email||!code)return status('Escribe tu correo y el código recibido.','err');
+ if(!session?.access_token&&(!email||!code))return status('Entra con Google o escribe tu correo y el código recibido.','err');
  if(!cents('hour')&&!cents('day')&&!cents('week')&&!cents('month'))return status('Pon al menos un precio.','err');
  $('publishBtn').disabled=true;status('Comprobando el código y publicando…');
  try{
-  const session=await api('/auth/v1/verify',{method:'POST',body:JSON.stringify({type:'email',email,token:code})});
+  if(!session?.access_token){session=await api('/auth/v1/verify',{method:'POST',body:JSON.stringify({type:'email',email,token:code})});localStorage.setItem('aparca_session',JSON.stringify(session))}
   const token=session.access_token;if(!token)throw new Error('El código no es válido o ha caducado.');
   try{await api('/rest/v1/rpc/accept_legal',{method:'POST',body:JSON.stringify({p_version:'2026-12-27'})},token)}catch(e){}
   const type=$('type').value;
@@ -262,7 +289,7 @@ async function loadAccount(){
  try{
   const user=await api('/auth/v1/user',{},session.access_token);session.user=user;
   let prof=await api('/rest/v1/profiles?select=*&id=eq.'+user.id,{},session.access_token);
-  if(!prof.length){await api('/rest/v1/profiles',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({id:user.id,email:user.email,display_name:''})},session.access_token);prof=await api('/rest/v1/profiles?select=*&id=eq.'+user.id,{},session.access_token)}
+  if(!prof.length){await api('/rest/v1/profiles',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({id:user.id,email:user.email,display_name:user.user_metadata?.full_name||user.user_metadata?.name||''})},session.access_token);prof=await api('/rest/v1/profiles?select=*&id=eq.'+user.id,{},session.access_token)}
   const pr=prof[0]||{};$('displayName').value=pr.display_name||'';
   $('accountData').innerHTML=`<p><strong>Correo:</strong> ${esc(user.email)}</p><p><strong>Teléfono:</strong> ${esc(pr.phone_e164||'Sin añadir')} ${pr.phone_verified_at?'✅ verificado':''}</p><p><strong>Valoración:</strong> ${esc(pr.rating_avg||0)} ★ (${esc(pr.rating_count||0)})</p><p><strong>Cuenta creada:</strong> ${fmtDate(pr.created_at||user.created_at)}</p>`;
   $('accountActions').style.display='block';$('myArea').style.display='block';
@@ -276,14 +303,29 @@ async function loadAccount(){
   const rentals=bookings.filter(b=>b.client_id===user.id),owned=bookings.filter(b=>b.owner_id===user.id);
   $('myRentals').innerHTML=rentals.length?rentals.map(card).join(''):'<div class="empty">Aún no has alquilado ninguna plaza.</div>';
   $('myBookings').innerHTML=owned.length?owned.map(card).join(''):'<div class="empty">Aún no hay reservas de tus plazas.</div>';
-  lstatus('✅ Sesión iniciada. Tus datos están actualizados.','ok');
+  $('loginEmail').value=user.email||'';$('email').value=user.email||'';$('googlePublishStatus').textContent='✅ Ya has entrado: puedes publicar sin código.';$('googlePublishStatus').className='status ok';lstatus('✅ Sesión iniciada. Tus datos están actualizados.','ok');
  }catch(e){lstatus(e.message,'err')}
 }
 $('sendLoginCode').addEventListener('click',async()=>{const email=$('loginEmail').value.trim();if(!email)return lstatus('Escribe tu correo.','err');try{await api('/auth/v1/otp',{method:'POST',body:JSON.stringify({email,create_user:true})});lstatus('Código enviado. Revisa tu correo.','ok');$('loginCode').focus()}catch(e){lstatus(e.message,'err')}});
 $('loginForm').addEventListener('submit',async ev=>{ev.preventDefault();try{session=await api('/auth/v1/verify',{method:'POST',body:JSON.stringify({type:'email',email:$('loginEmail').value.trim(),token:$('loginCode').value.trim()})});localStorage.setItem('aparca_session',JSON.stringify(session));await loadAccount()}catch(e){lstatus(e.message,'err')}});
 $('saveProfile').addEventListener('click',async()=>{try{await api('/rest/v1/profiles?id=eq.'+session.user.id,{method:'PATCH',body:JSON.stringify({display_name:$('displayName').value.trim()})},session.access_token);lstatus('✅ Datos guardados.','ok')}catch(e){lstatus(e.message,'err')}});
 $('logout').addEventListener('click',()=>{localStorage.removeItem('aparca_session');location.reload()});
-loadAccount();
+const cameFromGoogle=captureGoogleSession();loadAccount();if(cameFromGoogle)setTimeout(()=>document.getElementById('mi-cuenta').scrollIntoView(),50);
 loadSpots();setInterval(loadSpots,10000);
+</script>
+<script>
+// AdSense activado 27/12/2026: código de verificación/anuncios en el <head>.
+// Sin ADSENSE_SLOT (bloque manual aún sin crear) el hueco manual se elimina solo;
+// los anuncios los sirve el código del head según la configuración de AdSense.
+const ADSENSE_CLIENT="ca-pub-4537714551360790", ADSENSE_SLOT="";
+(function(){const slot=document.getElementById('adSlot');if(!slot)return;
+ if(!/^ca-pub-\d{16}$/.test(ADSENSE_CLIENT)||!/^\d+$/.test(ADSENSE_SLOT)){slot.remove();return;}
+ const ins=slot.querySelector('ins');ins.dataset.adClient=ADSENSE_CLIENT;ins.dataset.adSlot=ADSENSE_SLOT;
+ slot.style.display='block';
+ const sc=document.createElement('script');sc.async=true;sc.crossOrigin='anonymous';
+ sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ADSENSE_CLIENT;
+ sc.onload=()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){slot.remove()}};
+ if(window.adsbygoogle){try{window.adsbygoogle.push({})}catch(e){slot.remove()}return;}
+ sc.onerror=()=>slot.remove();document.head.appendChild(sc);})();
 </script>
 </body></html>
